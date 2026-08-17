@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  operon:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: operon-app
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env.local
+    environment:
+      - NODE_ENV=production
