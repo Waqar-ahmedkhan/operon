@@ -47,7 +47,7 @@
     "@neondatabase/serverless": "^1.1.0",
     "@sentry/nextjs": "^10.65.0",
     "@sentry/node": "^10.65.0",
-    "@shadcn/react": "^0.2.0",
+    "@shadcn/react": "^0.3.0",
     "@trigger.dev/react-hooks": "4.5.3",
     "@trigger.dev/sdk": "4.5.3",
     "@xyflow/react": "^12.11.2",
