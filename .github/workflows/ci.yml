@@ -2,9 +2,9 @@ name: CI / Production Quality Check
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "staging", "development-alpha"]
   pull_request:
-    branches: ["main"]
+    branches: ["main", "staging", "development-alpha"]
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}

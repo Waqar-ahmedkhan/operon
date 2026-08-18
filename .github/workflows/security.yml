@@ -2,9 +2,9 @@ name: Security Analysis
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "staging", "development-alpha"]
   pull_request:
-    branches: ["main"]
+    branches: ["main", "staging", "development-alpha"]
   schedule:
     - cron: "0 0 * * 1"
 
